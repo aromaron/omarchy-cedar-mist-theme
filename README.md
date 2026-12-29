@@ -21,3 +21,8 @@ All four are 4K. The first opens with a short intro that ends on the still.
 4. Treetops in the mist
 
 Image credits are in [CREDITS.md](CREDITS.md).
+
+## License
+
+[MIT](LICENSE) for `colors.toml` and the other theme files. The images in `backgrounds/`, also seen in
+`preview.png`, belong to their owners and keep their own terms: see [CREDITS.md](CREDITS.md).
