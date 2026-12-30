@@ -1,5 +1,7 @@
 # Cedar Mist
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/cedar-mist)
+
 A dark forest-green [Omarchy](https://omarchy.org) theme with warm cream text and a soft moss
 accent, made for foggy mornings among cedars.
 
